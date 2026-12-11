@@ -1,6 +1,6 @@
 # Verification report
 
-Verified on **11 December 2026**. This report describes local checks, not a live deployment.
+Verified on **11 December 2026**. This report covers local checks and the published GitHub Pages deployment.
 
 ## Automated calculation checks
 
@@ -58,11 +58,20 @@ Screenshots:
 
 Minor issues found during review were corrected: negative zero in the baseline comparison, the skip link resetting the active view, and scenario assumptions appearing reset after navigation while their model state persisted.
 
+## Published deployment checks
+
+- [Source repository](https://github.com/Normah20-eng/marketing-command-centre) published from commit `6a79c182857ea130a62cb5b94c9f07fa20c6595d`.
+- [Remote CI](https://github.com/Normah20-eng/marketing-command-centre/actions/runs/48821626355) passed the calculation tests and static build.
+- [GitHub Pages deployment](https://github.com/Normah20-eng/marketing-command-centre/actions/runs/48822090468) completed successfully.
+- [Live demo](https://normah20-eng.github.io/marketing-command-centre/) loaded over HTTPS with the synthetic-data disclosure visible.
+- Selecting Accra changed Q4 revenue from GH₵3.5M to GH₵1.9M. The simulator adopted the selected market.
+- Raising customer value by 15% increased projected contribution by GH₵248,086 while acquisition counts remained unchanged. Reset restored the baseline.
+- No browser console errors or warnings were captured during these hosted checks.
+- Exports and responsive layout were verified locally; those full checks were not repeated on the hosted version.
+
 ## Scope and limitations
 
 - The portable HTML was tested over local HTTP. Direct `file:` navigation could not be tested through the browser automation policy. The bundle has all CSS and application code inline and no imported modules or external runtime dependencies.
 - No real-device, cross-browser or formal screen-reader audit was conducted.
-- The CI and manual GitHub Pages workflows are prepared but have not run remotely.
-- The source repository has been created. Live deployment verification is pending.
 - No employer/client data, credentials, analytics tracking or real performance claims are included.
 

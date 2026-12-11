@@ -1,5 +1,12 @@
 # Publishing guide
 
+## Published links
+
+- [Live demo](https://normah20-eng.github.io/marketing-command-centre/)
+- [GitHub profile](https://github.com/Normah20-eng)
+
+GitHub Pages is enabled with GitHub Actions as its source. The first deployment succeeded on 11 December 2026.
+
 ## Repository
 
 The source repository is [Normah20-eng/marketing-command-centre](https://github.com/Normah20-eng/marketing-command-centre). The instructions below also support adapting the project in a separate repository.
@@ -29,12 +36,11 @@ Build command: node scripts/build.mjs
 Output directory: dist
 ```
 
-## After publication
+## Maintaining the published project
 
 - Check the overview, filters, simulator, downloads and mobile layout at the actual hosted URL.
-- Update the README status and add the verified source/demo links.
-- Replace the prepared profile README's unpublished-project sentence with those links.
-- Pin the repository on your profile.
+- After application changes, run the manual deployment workflow and verify the hosted result.
+- Keep source/demo links current in the project and profile READMEs.
 - Keep the synthetic-data disclosure prominent in the demo, README and any screenshots.
 
 GitHub references: [profile README](https://docs.github.com/en/account-and-profile/how-tos/setting-up-and-managing-your-github-profile/customizing-your-profile/managing-your-profile-readme), [custom Pages workflows](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages).

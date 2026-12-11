@@ -6,7 +6,7 @@ An independent portfolio project by **Nana Kwaku Normah Awuah, MCIM** connecting
 
 > **Synthetic demonstration:** Every business metric, customer segment and survey response is invented. Akwa Consumer Co. is a fictional business. Nothing here represents an employer's or client's performance, a historical professional achievement or a validated investment forecast.
 
-[View source on GitHub](https://github.com/Normah20-eng/marketing-command-centre)
+[Open the live demo](https://normah20-eng.github.io/marketing-command-centre/) · [View source on GitHub](https://github.com/Normah20-eng/marketing-command-centre)
 
 ![Marketing Command Centre executive overview](docs/dashboard-preview.jpg)
 
@@ -106,8 +106,8 @@ The earlier framework stack was a proposal. This implementation deliberately use
 
 ## Status
 
-Source published on GitHub, with a production build and automated calculation tests. Live demo deployment is being configured. See the verification report for completed checks and limitations.
+Published on GitHub and live on GitHub Pages. All 17 calculation tests passed, the remote CI and deployment workflows succeeded, and hosted filters and simulator interactions were verified on 11 December 2026. See the verification report for completed checks and limitations.
 
 ## License
 
-No open-source license has been selected. Review reuse and licensing preferences before public distribution.
+No open-source license has been selected. Public availability does not grant an open-source licence; contact the repository owner about reuse.
