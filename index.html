@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Marketing Command Centre — an independent portfolio project by Nana Kwaku Normah Awuah, MCIM. Explore synthetic commercial analytics and marketing investment scenarios.">
+  <meta name="theme-color" content="#142b28">
+  <title>Marketing Command Centre | Normah Awuah</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='10' fill='%23142b28'/%3E%3Cpath d='M9 28V12l11 11 11-11v16' stroke='%23c5ef70' fill='none' stroke-width='4'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="./src/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to dashboard</a>
+  <aside class="sidebar">
+    <a href="#overview" class="wordmark"><span class="logo">M</span><span>Marketing<br><strong>Command Centre</strong></span></a>
+    <div class="workspace"><span class="workspace-icon">A</span><div>Akwa Consumer Co.<small>Fictional business · Ghana</small></div></div>
+    <p class="nav-label">DECISION WORKSPACE</p>
+    <nav aria-label="Dashboard sections" id="nav"></nav>
+    <div class="sidebar-bottom"><span class="avatar">NA</span><div>Nana Kwaku Normah Awuah<small>MCIM · Independent portfolio</small></div></div>
+  </aside>
+  <div class="shell">
+    <header class="topbar"><div><span class="breadcrumb">Workspace</span><span class="separator">/</span><span id="crumb">Executive overview</span></div><span class="demo-badge">SYNTHETIC DATA</span></header>
+    <main id="main" tabindex="-1">
+      <div class="page-heading"><div><p class="eyebrow">STRATEGY. EVIDENCE. DECISIONS.</p><h1 id="page-title">The commercial picture.</h1><p id="page-subtitle">A clear view of growth, efficiency and the next investment decision.</p></div><button id="export-report" class="button secondary">Export board brief <span aria-hidden="true">↧</span></button></div>
+      <section class="filterbar" aria-label="Dashboard filters">
+        <div class="filter-group"><label for="period">Reporting period</label><select id="period"><option value="q4">Q4 2026 · Oct–Dec</option><option value="q3">Q3 2026 · Jul–Sep</option><option value="year">Full year 2026</option><option value="dec">December 2026</option></select></div>
+        <div class="filter-group"><label for="region">Market</label><select id="region"><option value="all">All markets</option><option>Accra</option><option>Kumasi</option><option>Takoradi</option></select></div>
+        <div class="filter-group"><label for="channel">Channel</label><select id="channel"><option value="all">All channels</option><option>Paid search</option><option>Paid social</option><option>Creators</option><option>CRM & referrals</option><option>Partnerships</option></select></div>
+        <div class="filter-meta"><span class="currency">GHS</span><span>Illustrative 2026 dataset<br><small id="comparison-label">Compared with Q3 2026</small></span></div>
+      </section>
+      <div id="view"></div>
+      <footer><span>Independent project by <strong>Nana Kwaku Normah Awuah, MCIM</strong></span><span>All data is synthetic. No employer or client results.</span></footer>
+    </main>
+  </div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script type="module" src="./src/app.js"></script>
+</body>
+</html>

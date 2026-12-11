@@ -1,0 +1,28 @@
+MARKETING COMMAND CENTRE
+SYNTHETIC PORTFOLIO DEMONSTRATION — NOT BUSINESS RESULTS
+Prepared by Nana Kwaku Normah Awuah, MCIM
+
+Scope: Q4 2026 | all | all
+Comparison: Q3 2026
+Currency: GHS
+
+Revenue: 3547064 (7.6% change)
+Marketing spend: 565535
+Net contribution after marketing: 928845
+Blended CAC: 110.87
+Revenue / marketing spend: 6.27x
+Budget utilisation: 99.9%
+12-month contribution LTV:CAC (modelled): 5.39x
+
+DECISIONS TO CONSIDER
+Revenue grew 7.6%
+Net contribution after marketing is GHS 928,845. Check the movement in margin alongside topline growth.
+
+Test incremental spend in CRM & referrals
+Its modelled contribution LTV:CAC is 13.3×. Test a small reallocation with a holdout; average efficiency does not prove marginal return.
+
+Investigate Paid social
+Paid social has a blended CAC of GHS 162. Review cohort quality and run an incrementality test before scaling.
+
+LIMITATIONS
+All inputs are invented and reproducible, including the brand survey. Revenue/spend is descriptive, not incremental ROAS. Contribution excludes fixed overheads and tax. LTV is a finite 12-month retention model, not realised lifetime value. No causal inference or validated forecasts are presented. Simulator scenarios must be exported separately.
